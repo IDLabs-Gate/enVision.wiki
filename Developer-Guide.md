@@ -33,51 +33,51 @@ Before using a detector/recognizer you need to call load( ) to load the correspo
 
 ### class YOLO (Swift) “Object detection”
 
-[ load(model) ] takes a number to specify which of the four available YOLO models to load.
+_load(model)_ takes a number to specify which of the four available YOLO models to load.
 
-[ run(image) ] takes a whole frame image and outputs an array of (label, probability, box, object image).
+_run(image)_ takes a whole frame image and outputs an array of (label, probability, box, object image).
 
-[ clean( ) ] frees the memory.
+_clean( )_ frees the memory.
 
 ### class FaceDetector (Swift) “Face detection”
 
 wraps the CIDetector of type CIDetectorTypeFace.
 
-[ extractFaces(image) ] takes a whole frame image and outputs an array of (face snap, box rectangle in the screen coordinates, whether a smile is detected or not).
+_extractFaces(image)_ takes a whole frame image and outputs an array of (face snap, box rectangle in the screen coordinates, whether a smile is detected or not).
 
 ### class FaceNet (Swift) “Face recognition” 
 
-[ load( ) ] only one model available.
+_load( )_ only one model available.
 
-[ run(image) ] takes a face snap image (from the iOS face detector) and outputs an array of numbers as a feature vector to be used for classification (e.g. by kNN).
+_run(image)_ takes a face snap image (from the iOS face detector) and outputs an array of numbers as a feature vector to be used for classification (e.g. by kNN).
 
-[ clean( ) ] frees the memory.
+_clean( )_ frees the memory.
 
 ### class Inception (Swift) “Object recognition” 
 
-[ load( ) ] for default Inception v3 model.
+_load( )_ for default Inception v3 model.
 
-[ loadRetrained( ) ] for retrained models.
+_loadRetrained( )_ for retrained models.
 
-[ run(image) ] takes a whole frame image and outputs an array of (label, probability).
+_run(image)_ takes a whole frame image and outputs an array of (label, probability).
 
-[ clean( ) ] frees the memory.
+_clean( )_ frees the memory.
 
 ### class Jetpac (Swift) “Object recognition” 
-[ load( ) ] using the jpcnn_ function call from DeepBeliefSDK to load the .ntwk file.
+_load( )_ using the jpcnn_ function call from DeepBeliefSDK to load the .ntwk file.
 
-[ run(image) ] takes a whole frame image and outputs an array of (label, probability).
+_run(image)_ takes a whole frame image and outputs an array of (label, probability).
 
-[ run2(image) ] takes a snap image and outputs an array of numbers as a feature vector to be used for classification (e.g. by kNN).
+_run2(image)_ takes a snap image and outputs an array of numbers as a feature vector to be used for classification (e.g. by kNN).
 
-[ clean( ) ] frees the memory.
+_clean( )_ frees the memory.
 
 ### class kNN (Swift) “Feature classification” 
-[ load( ) ] loads kNN model.
+_load( )_ loads kNN model.
 
-[run(x, samples, classes)] takes a feature vector (x), and an array of feature vectors (samples) with array of corresponding integer numbers (classes), outputs the closest class of them to x and the minimum Euclidean distance between x and samples of that class.
+_run(x, samples, classes)_ takes a feature vector (x), and an array of feature vectors (samples) with array of corresponding integer numbers (classes), outputs the closest class of them to x and the minimum Euclidean distance between x and samples of that class.
 
-[ clean( ) ] frees the memory.
+_clean( )_ frees the memory.
 
 ## Auxiliary classes 
 
