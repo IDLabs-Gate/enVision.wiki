@@ -18,7 +18,7 @@
 
 **Transparency.swift** > User interface element used in ViewController to draw colored rectangles.
 
-**Camera.swift** > extension to ViewController to create AVCapture session and obtain image frames from camera while previewing video output on a “WorldView” layer. Important function in it is captureOutput( ) that runs a task _frameProcessing( )_ on each camera video frame. By changing the function assigned to _frameProcessing_ variable in ViewController.swift one can switch the current task running on camera frames.
+**Camera.swift** > extension to ViewController to create AVCapture session and obtain image frames from camera while previewing video output on a “WorldView” layer. Important function in it is captureOutput( ) that runs a task _frameProcessing( )_ on each camera frame. By changing the closure assigned to _frameProcessing_ variable one can switch the current task running on camera frames.
 
 **TypeExtensions.swift** > A personal collection of useful utils and extension functions for common tasks in Swift programming, used slightly in the code.
 
