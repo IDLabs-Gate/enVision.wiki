@@ -18,7 +18,7 @@
 
 **Transparency.swift** > User interface element used in ViewController to draw colored rectangles.
 
-**Camera.swift** > extension to ViewController to create AVCapture session and obtain image frames from camera while previewing video output on a “WorldView” layer. Important function in it is captureOutput( ) that runs a task “frameProcessing( )” on each camera video frame. By changing the function assigned to frameProcessing in ViewController.swift one can switch the current task running on camera frames.
+**Camera.swift** > extension to ViewController to create AVCapture session and obtain image frames from camera while previewing video output on a “WorldView” layer. Important function in it is captureOutput( ) that runs a task _frameProcessing( )_ on each camera video frame. By changing the function assigned to _frameProcessing_ variable in ViewController.swift one can switch the current task running on camera frames.
 
 **TypeExtensions.swift** > A personal collection of useful utils and extension functions for common tasks in Swift programming, used slightly in the code.
 
@@ -95,7 +95,7 @@ It contains multiple extensions to ViewController each corresponds to certain UI
 
 **YOLO/FaceNet/Inception/Jetpac**: sections where Main classes capabilities are directly used.
 
-**Menu UI**: for the Model selection menu, each model needs to [ load( ) ] and to assign frameProcessing ( ) to a closure eventually containing the [ run( ) ] of the model to process each frame.
+**Menu UI**: for the Model selection menu, each model needs to _load( )_ and to assign _frameProcessing( )_ to a closure eventually containing the _run( )_ of the model to process each frame.
 
 **Gestures**: where taps and presses of screen and data slots are processed.
 
