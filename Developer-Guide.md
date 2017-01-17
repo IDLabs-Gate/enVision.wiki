@@ -91,7 +91,7 @@ TensorFlow wrapper for kNN model that works on a feature vector and other sample
 
 Just an example for using enVision classes in a simple user interface to show their capabilities. Replace with your own user interface code.
 
-It contains multiple extensions to ViewController each corresponds to certain UI object, and is divided into marked sections (//MARK:) that can be accessed by [ cmd+j ] :
+It contains multiple extensions to ViewController each corresponds to certain UI object, and is divided into marked sections (//MARK:) that can be accessed from Xcode's Jump Bar:
 
 **YOLO/FaceNet/Inception/Jetpac**: sections where Main classes capabilities are directly used.
 
